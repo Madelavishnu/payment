@@ -1,28 +1,4 @@
-'''import google.generativeai as genai
 
-API_KEY  ="AIzaSyDgmz4yaThd2pHK4K3A9AE5Lf78MRfWexE"
-genai.configure(api_key = API_KEY)
-
-model = genai.GenerativeModel('gemini-1.5-flash')
-
-chat = model.start_chat(history=[])
-
-def chat():
-    print("🤖 Gemini Chatbot (type 'exit' to stop)")
-    conversation = model.start_chat()
-
-    while True:
-        user_input = input("You: ")
-        if user_input.lower() == "exit":
-            print("Goodbye! 👋")
-            break
-
-        response = conversation.send_message(user_input)
-        print("Gemini:", response.text)
-
-# Run chatbot
-chat()
-'''
 
 import streamlit as st
 import google.generativeai as genai
