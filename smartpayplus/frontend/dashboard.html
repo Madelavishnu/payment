@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartPay+ Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="face.js" defer></script>
+  <script src="api.js" defer></script>
+  <script src="voice.js" defer></script>
+  <script src="charts.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h2>SmartPay+ Dashboard</h2>
+    <button onclick="startVoice()">🎙️ Voice Assistant</button>
+  </header>
+
+  <section class="dashboard">
+    <div class="card">
+      <h3>Register Face</h3>
+      <video id="camera" autoplay></video>
+      <button onclick="captureFace()">Register Face</button>
+    </div>
+
+    <div class="card">
+      <h3>Make a Transaction</h3>
+      <input type="text" id="merchant" placeholder="Merchant URL" />
+      <input type="number" id="amount" placeholder="Amount (₹)" />
+      <button onclick="makeTransaction()">Pay Now</button>
+      <p id="txn-status"></p>
+    </div>
+
+    <div class="card">
+      <h3>Transaction Categories</h3>
+      <canvas id="chart"></canvas>
+    </div>
+
+    <div class="card">
+      <h3>Travel Planner</h3>
+      <ul id="travel-list"></ul>
+    </div>
+  </section>
+</body>
+</html>
